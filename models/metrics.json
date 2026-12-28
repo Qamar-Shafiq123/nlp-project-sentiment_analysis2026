@@ -1,0 +1,50 @@
+{
+  "dataset_rows": 49582,
+  "training_rows": 39665,
+  "testing_rows": 9917,
+  "best_model": "Logistic Regression",
+  "models": {
+    "Logistic Regression": {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.9042049006756075,
+      "precision": 0.8958128563003736,
+      "recall": 0.9156118143459916,
+      "f1_score": 0.90560413354531,
+      "confusion_matrix_labels": [
+        "negative",
+        "positive"
+      ],
+      "confusion_matrix": [
+        [
+          4410,
+          530
+        ],
+        [
+          420,
+          4557
+        ]
+      ]
+    },
+    "Multinomial Naive Bayes": {
+      "model_name": "Multinomial Naive Bayes",
+      "accuracy": 0.8819199354643541,
+      "precision": 0.8751971608832808,
+      "recall": 0.8919027526622463,
+      "f1_score": 0.8834709921385212,
+      "confusion_matrix_labels": [
+        "negative",
+        "positive"
+      ],
+      "confusion_matrix": [
+        [
+          4307,
+          633
+        ],
+        [
+          538,
+          4439
+        ]
+      ]
+    }
+  }
+}
